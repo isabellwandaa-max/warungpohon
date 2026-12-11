@@ -1,0 +1,8 @@
+.env
+vendor/
+writable/cache/*
+writable/logs/*
+writable/session/*
+public/uploads/*
+writable/debugbar/*
+writable/debugbar/*
